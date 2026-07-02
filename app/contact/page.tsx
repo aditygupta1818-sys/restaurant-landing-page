@@ -24,7 +24,7 @@ export default function ContactPage() {
     }
 
     return (
-        <main className="min-h-screen bg-gray-100 flex justify-center items-center">
+        <main className="min-h-screen bg-[url('/images/contactbg.avif')] bg-cover bg-center bg-no-repeat  flex justify-center items-center">
             <div className="w-md bg-white p-8 rounded-lg shadow-lg">
 
                 <h1 className="text-3xl font-bold text-center text-yellow-600 mb-6">
